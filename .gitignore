@@ -1,0 +1,35 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained model artifacts and checkpoints (kept local)
+artifacts/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Archives and generated outputs
+*.zip
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
