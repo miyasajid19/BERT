@@ -1,0 +1,7 @@
+﻿# Trained model weights and local checkpoints are intentionally kept out of Git.
+model/
+
+# Python and notebook-generated files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
