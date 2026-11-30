@@ -28,3 +28,14 @@ A small research project that fine-tunes **BERT-base-uncased** as a masked langu
 
 The notebook tokenizes the non-empty text, concatenates and groups tokens into fixed-size blocks, then trains with Hugging Face `Trainer` and `DataCollatorForLanguageModeling`.
 
+## Training results
+
+The completed three-epoch GPU run reported:
+
+- Training runtime: approximately **82.48 seconds**.
+- Validation loss: **1.7398**.
+- MLM perplexity: **5.6964**.
+- Parameter count: approximately **109.5 million**.
+
+These are masked-language-model evaluation metrics, not a direct measure of open-ended generation quality.
+
