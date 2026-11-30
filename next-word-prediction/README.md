@@ -13,3 +13,18 @@ A small research project that fine-tunes **BERT-base-uncased** as a masked langu
 - Optionally stop when sentence-ending punctuation is generated.
 - Run inference locally through a Streamlit interface.
 
+## Training data and configuration
+
+| Setting | Value |
+|---|---|
+| Base model | `bert-base-uncased` |
+| Dataset | `Salesforce/wikitext-2-raw-v1` (WikiText-2 raw) |
+| Objective | Masked language modeling (15% masking probability) |
+| Epochs | 3 |
+| Sequence block size | 128 tokens |
+| Learning rate | `5e-5` |
+| Weight decay | `0.01` |
+| Effective batch | 16 per device × 2 gradient accumulation steps |
+
+The notebook tokenizes the non-empty text, concatenates and groups tokens into fixed-size blocks, then trains with Hugging Face `Trainer` and `DataCollatorForLanguageModeling`.
+
