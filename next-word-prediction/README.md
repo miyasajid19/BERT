@@ -39,3 +39,25 @@ The completed three-epoch GPU run reported:
 
 These are masked-language-model evaluation metrics, not a direct measure of open-ended generation quality.
 
+## Local setup
+
+Use Python 3.10+ in a virtual environment. Install the runtime packages:
+
+```bash
+pip install torch transformers streamlit
+```
+
+The training notebook additionally requires:
+
+```bash
+pip install datasets accelerate jupyter
+```
+
+The trained model must be available in the local `model/` directory before starting the app. Launch Streamlit from this project directory:
+
+```bash
+python -m streamlit run app.py
+```
+
+By default, Streamlit serves the app at `http://localhost:8501`.
+
