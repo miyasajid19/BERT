@@ -1,0 +1,30 @@
+{
+  "base_model": "facebook/bart-base",
+  "dataset": "cnn_dailymail 3.0.0",
+  "train_samples": 20000,
+  "validation_samples": 500,
+  "epochs": 1,
+  "max_source_length": 512,
+  "max_target_length": 128,
+  "training_seconds": 368.93,
+  "gpu": "NVIDIA H100 80GB HBM3 MIG 3g.40gb",
+  "train_metrics": {
+    "train_runtime": 368.7085,
+    "train_samples_per_second": 54.243,
+    "train_steps_per_second": 3.39,
+    "total_flos": 6066010790461440.0,
+    "train_loss": 2.3090074127197266,
+    "epoch": 1.0
+  },
+  "evaluation_metrics": {
+    "eval_loss": 1.8102837800979614,
+    "eval_rouge1": 42.3329,
+    "eval_rouge2": 19.8683,
+    "eval_rougeL": 29.0829,
+    "eval_rougeLsum": 39.3914,
+    "eval_runtime": 144.7233,
+    "eval_samples_per_second": 3.455,
+    "eval_steps_per_second": 1.727,
+    "epoch": 1.0
+  }
+}
