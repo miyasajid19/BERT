@@ -1,0 +1,10 @@
+torch
+transformers>=4.45,<5
+datasets>=3,<5
+accelerate>=1.0
+evaluate>=0.4.3
+rouge_score
+sentencepiece
+streamlit>=1.40
+numpy
+pandas
